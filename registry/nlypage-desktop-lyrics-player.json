@@ -1,0 +1,13 @@
+{
+    "id": "desktopLyricsPlayer",
+    "name": "Desktop Lyrics Player",
+    "capabilities": ["desktop-widget"],
+    "category": "media",
+    "repo": "https://github.com/nlypage/dms-desktop-lyrics-player",
+    "author": "nlypage",
+    "description": "The D-Island lyric overlay on your desktop: native word-sweep karaoke animation, compact transport and wave seek bar, zero external dependencies",
+    "dependencies": [],
+    "compositors": ["any"],
+    "distro": ["any"],
+    "screenshot": "https://raw.githubusercontent.com/nlypage/dms-desktop-lyrics-player/main/screenshot.png"
+}

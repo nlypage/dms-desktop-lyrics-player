@@ -1,0 +1,17 @@
+{
+    "id": "desktopLyricsPlayer",
+    "name": "Desktop Lyrics Player",
+    "description": "Island-styled lyrics and title text as the hero of the desktop, with compact transport buttons that reuse the shell's own media controls.",
+    "version": "1.0.0",
+    "author": "nlypage",
+    "type": "desktop",
+    "capabilities": ["desktop-widget", "media", "lyrics"],
+    "component": "./DesktopLyrics.qml",
+    "icon": "lyrics",
+    "settings": "./Settings.qml",
+    "requires_dms": ">=2.1.0",
+    "permissions": [
+        "settings_read",
+        "settings_write"
+    ]
+}
